@@ -28,12 +28,6 @@ I design, build, and optimize large-scale data architectures, distributed proces
 - **Tech Stack:** Databricks, PySpark, dbt, Apache Airflow, Azure.
 - **Impact:** Improved data engineering velocity by 40% and cut query execution time for analytics teams in half.
 
----
-
-### 📊 GitHub Analytics
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahidvkd&show_icons=true&theme=radial)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shahidvkd&layout=compact&theme=radial)
 
 ---
 
